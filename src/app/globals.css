@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans:
+    -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto,
+    sans-serif;
+  --color-zemin: #0e0f11;
+  --color-yuzey: #16181b;
+  --color-yuzey-2: #1d2024;
+  --color-cizgi: rgb(255 255 255 / 0.08);
+  --color-cizgi-guclu: rgb(255 255 255 / 0.14);
+  --color-metin: #efefef;
+  --color-metin-2: #9c9c9c;
+  --color-metin-3: #6f7277;
+  --color-iyi: #3fb27f;
+  --color-uyari: #e0a53a;
+  --color-kotu: #e5534b;
+}
+
+:root {
+  color-scheme: dark;
+  /* fixed per game, validated against #16181b (dataviz validator, all pairs pass) */
+  --seri-1: #338ced;
+  --seri-2: #e76624;
+  --seri-3: #00a888;
+}
+
+body {
+  background: var(--color-zemin);
+  color: var(--color-metin);
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,32 @@
+{
+  "saatDilimi": "Europe/Istanbul",
+  "admob": {
+    "yayinciKimligi": "pub-0000000000000000"
+  },
+  "appStoreConnect": {
+    "anahtarKimligi": "ABC123DEFG",
+    "issuerId": "00000000-0000-0000-0000-000000000000",
+    "vendorNumarasi": "00000000"
+  },
+  "posthog": {
+    "sunucu": "https://eu.posthog.com"
+  },
+  "oyunlar": [
+    {
+      "id": "ilk-oyun",
+      "ad": "İlk Oyunum",
+      "appleId": "0000000000",
+      "admobApp": "ca-app-pub-0000000000000000~0000000000",
+      "revenuecat": {
+        "proje": "abcd1234",
+        "anahtarDosyasi": "rc-ilk-oyun.key"
+      },
+      "posthogProje": 12345
+    },
+    {
+      "id": "ikinci-oyun",
+      "ad": "İkinci Oyunum",
+      "admobApp": "ca-app-pub-0000000000000000~1111111111"
+    }
+  ]
+}

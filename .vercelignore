@@ -1,0 +1,6 @@
+node_modules
+.next
+gizli
+pano.config.json
+veri/ham
+.env*
